@@ -6,7 +6,7 @@ Gem::Specification.new do |s|
   s.homepage = "https://github.com/mastahyeti/gcr"
   s.licenses = ["MIT"]
 
-  s.add_runtime_dependency "google-protobuf", "~> 3.25"
+  s.add_runtime_dependency "google-protobuf", ">= 3.25", "< 5"
 
   s.add_development_dependency "grpc", "~> 1.78.0"
   s.add_development_dependency "rspec", ">= 3.5"
